@@ -4,6 +4,8 @@ A Pokemon battle engine and a playable terminal game in pure Python:
 1025 species, 709 moves, the full 18x18 type chart, the real damage
 formula. Built to find out where a textbook design breaks at scale.
 
+![Charizard against Sneasler, played to the end in the terminal](docs/battle.gif)
+
 ## Running it
 
 ```
@@ -20,6 +22,8 @@ No arguments, no install, no dependencies.
 One or two players at the same keyboard. Pick a Pokemon by name, from the
 starters -- choosing Charmander, Charmeleon *or* Charizard -- or at
 random; pick a level; fight with arrow keys, HP bars and type tags.
+
+![Choosing a move: type, kind, power and PP](docs/choose-a-move.png)
 
 ## What is inside
 
